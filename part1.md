@@ -34,27 +34,3 @@
 |:--:|
 
 实际上利用**RNA-seq**数据大规模在人类中识别circRNA的首家是斯坦福癌症研究所的Salzman,在2012年在多种细胞中发现数百个人类基因中包含circRNA[^9]。作者在发表时还发生了让人遗憾的故事：作者发现如此多的circRNA在人类细胞中出现，当然异常兴奋，自信满满地将文章投给了Nature，本以为这份喜悦的心情Nature的编辑也能体会到；但遗憾的是，编辑丝毫没有为这份热情所感动，没有认可作者发现的circRNA；作者当然很不爽，这么好的发现怎么能被浪费了呢，于是将文章又投给了另外的权威，但似乎编辑们都体会不到circRNA的魅力，给作者浇了一通冷水；无奈和气愤，作者最后直接投给了PLOS ONE。（原始资料找不到了，这里似乎黑了一把PLOS ONE，醉过~）
-
-**参考文献**
-
-[^1]Lee R C, Feinbaum R L, Ambros V. The C. elegans heterochronic gene lin-4 encodes small RNAs with antisense complementarity to lin-14\[J\].Cell, 1993, 75\(5\): 843-854.
-
-[^2]Diener T O. Potato spindle tuber “virus”: IV. A replicating, low molecular weight RNA\[J\]. Virology, 1971, 45\(2\): 411-428.
-
-[^3]Sanger H L, Klotz G, Riesner D, et al. Viroids are single-stranded covalently closed circular RNA molecules existing as highly base-paired rod-like structures\[J\]. Proceedings of the National Academy of Sciences, 1976, 73\(11\): 3852-3856.
-
-[^4]Hsu M T, Coca-Prados M. Electron microscopic evidence for the circular form of RNA in the cytoplasm of eukaryotic cells\[J\]. 1979.
-
-[^5]Capel B, Swain A, Nicolis S, et al. Circular transcripts of the testis-determining gene Sry in adult mouse testis\[J\]. Cell, 1993, 73\(5\): 1019-1030.
-
-[^6]Houseley J M, Garcia-Casado Z, Pascual M, et al. Noncanonical RNAs from transcripts of the Drosophila muscleblind gene\[J\]. Journal of Heredity, 2006, 97\(3\): 253-260.
-
-[^7]Guarnerio J, Bezzi M, Jeong J C, et al. Oncogenic Role of Fusion-circRNAs Derived from Cancer-Associated Chromosomal Translocations\[J\]. Cell, 2016, 165\(2\): 289-302.
-
-[^8]Memczak S, Jens M, Elefsinioti A, et al. Circular RNAs are a large class of animal RNAs with regulatory potency\[J\]. Nature, 2013, 495\(7441\): 333-338.
-
-[^9]Salzman J, Gawad C, Wang P L, et al. Circular RNAs are the predominant transcript isoform from hundreds of human genes in diverse cell types\[J\]. PloS one, 2012, 7\(2\): e30733.
-
-[^10]Nigro J M, Cho K R, Fearon E R, et al. Scrambled exons\[J\]. Cell, 1991, 64\(3\): 607-613.
-
-[^11]Cocquerelle C, Mascrez B, Hetuin D, et al. Mis-splicing yields circular RNA molecules\[J\]. The FASEB Journal, 1993, 7\(1\): 155-160.
