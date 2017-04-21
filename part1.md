@@ -14,9 +14,11 @@
 
 * **1979年**洛克菲勒大学的Hsu和Coca-Prados在显微镜下观测到**真核细胞**的细胞质中包含circRNA<sup id= "a4">[4](#myfootnote4)</sup>。
 
+<p align="center">
+  <img src="https://github.com/gnilihzeux/circRNA/blob/master/wiki_images/circRNA_history1.jpg" title="picture1"/>
+  <a>1979, Hsu and Coca-Prados</a>
+</p>
 
-| ![](circRNA_history1.jpg) |
-| :---: |
 * **1991年**Nigro，et.al.在Cell上发表了文章《Scrambled exons》，描述了几个肿瘤抑制基因的异常转录本——由外显子构成，没有多聚腺苷，表达低，在**人类和啮齿类**的**癌细胞**和正常细胞的细胞质中存在<sup id= "a10">[10](#myfootnote10)</sup>。
 
 * **1993年**Cocquerelle, et.al.在人类细胞中发现了由back-spliced外显子构成的转录本ets-1——它在细胞质中稳定存在——作者认为这是已知的**第一个**被确认来自核内pre-mRNA的环状转录本<sup id= "a11">[11](#myfootnote11)</sup>。另外，Capel, et.al.在成年**小鼠**精子中发现了精子决定基因Sry具有环状的转录本<sup id= "a5">[5](#myfootnote5)</sup>。
@@ -30,8 +32,9 @@
 
 其实人们开始重视起circRNA是在2013年：Memczak等人在Nature发表的文章表明circRNA在多个物种中广泛存在并且具有保守性，同时验证了CDR1as与miR-7的互作<sup id= "a8">[8](#myfootnote8)</sup>——一石激起千层浪，circRNA迅速地成为了科研的一颗闪亮的新星……
 
-|![](circRNA的历史2.png)|
-|:--:|
+<p align="center">
+  <img src="https://github.com/gnilihzeux/circRNA/blob/master/wiki_images/circRNA_history2.jpg"/>
+</p>
 
 实际上利用**RNA-seq**数据大规模在人类中识别circRNA的首家是斯坦福癌症研究所的Salzman,在2012年在多种细胞中发现数百个人类基因中包含circRNA<sup id= "a9">[9](#myfootnote9)</sup>。作者在发表时还发生了让人遗憾的故事：作者发现如此多的circRNA在人类细胞中出现，当然异常兴奋，自信满满地将文章投给了Nature，本以为这份喜悦的心情Nature的编辑也能体会到；但遗憾的是，编辑丝毫没有为这份热情所感动，没有认可作者发现的circRNA；作者当然很不爽，这么好的发现怎么能被浪费了呢，于是将文章又投给了另外的权威，但似乎编辑们都体会不到circRNA的魅力，给作者浇了一通冷水；无奈和气愤，作者最后直接投给了PLOS ONE。（原始资料找不到了，这里似乎黑了一把PLOS ONE，醉过~）
 
