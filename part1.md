@@ -34,7 +34,7 @@
 
 <p align="center">
   <img src="https://github.com/gnilihzeux/circRNA/blob/master/wiki_images/circRNA_history2.png"/>
-  <a>截止2017.4.21</a>
+  <a>    截止2017.4.21</a>
 </p>
 
 实际上利用**RNA-seq**数据大规模在人类中识别circRNA的首家是斯坦福癌症研究所的Salzman,在2012年在多种细胞中发现数百个人类基因中包含circRNA<sup id= "a9">[9](#myfootnote9)</sup>。作者在发表时还发生了让人遗憾的故事：作者发现如此多的circRNA在人类细胞中出现，当然异常兴奋，自信满满地将文章投给了Nature，本以为这份喜悦的心情Nature的编辑也能体会到；但遗憾的是，编辑丝毫没有为这份热情所感动，没有认可作者发现的circRNA；作者当然很不爽，这么好的发现怎么能被浪费了呢，于是将文章又投给了另外的权威，但似乎编辑们都体会不到circRNA的魅力，给作者浇了一通冷水；无奈和气愤，作者最后直接投给了PLOS ONE。（原始资料找不到了，这里似乎黑了一把PLOS ONE，醉过~）
