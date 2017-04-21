@@ -15,7 +15,7 @@
 * **1979年**洛克菲勒大学的Hsu和Coca-Prados在显微镜下观测到**真核细胞**的细胞质中包含circRNA<sup id= "a4">[4](#myfootnote4)</sup>。
 
 
-| ![](circRNA的历史1.jpg) |
+| ![](circRNA_history1.jpg) |
 | :---: |
 * **1991年**Nigro，et.al.在Cell上发表了文章《Scrambled exons》，描述了几个肿瘤抑制基因的异常转录本——由外显子构成，没有多聚腺苷，表达低，在**人类和啮齿类**的**癌细胞**和正常细胞的细胞质中存在<sup id= "a10">[10](#myfootnote10)</sup>。
 
