@@ -6,6 +6,7 @@
   * [[第三章：circRNA相关数据库|part3]]
     * [[circBase:首个环状RNA数据库|circBase]]
     * [[circRNADb：首个汇总编码蛋白环状RNA的数据库|circRNADb]]
+    * [[CircInteractome|CircInteractome]]
   * [[第四章：circRNA识别算法及流程|part4]]
     * [[识别方法比较|compare]]
     * [[find_circ|find_circ]]
